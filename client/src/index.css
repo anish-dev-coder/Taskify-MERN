@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+::placeholder {
+  text-transform: capitalize;
+  color: #222;
+}
+
+.toaster {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  font-weight: 600;
+}
+
+/* .bg-image {
+  background-image: url("./assets/task_12249799.png");
+  background-repeat: no-repeat;
+  background-position: center;
+} */
